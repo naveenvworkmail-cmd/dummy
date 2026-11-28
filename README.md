@@ -1,2 +1,1 @@
-# GitHub Pages
-Upload the contents of this folder (not the ZIP) to the repository root. In Settings > Pages select Deploy from a branch, main, / (root). Save. The site uses relative paths and no build step. The design is reconstructed from the Figma thumbnail and extracted images; text and spacing are approximate. Four repeated project cards reflect the thumbnail; replace them with actual case studies. Replace the generic LinkedIn link with your profile URL.
+Upload the contents of this folder to the repository root. Add your resume as assets/resume.pdf. Project cards open a preview; replace with case study links when available. Social profile links were not supplied.
