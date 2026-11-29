@@ -14,3 +14,6 @@
 @media(max-width:1000px){#experience .timeline{padding-right:35px}#experience .timeline:before{right:15px}#experience .timeline article:after{right:-26px}#experience .timeline time{float:none;display:block;margin-bottom:6px}}
 @media(max-width:650px){#experience{grid-template-columns:1fr}#experience .journey{position:static}#experience .timeline{min-height:0}}
 @media(prefers-reduced-motion:reduce){#experience .timeline article:hover,#experience .timeline article:focus-visible{transform:none}}
+
+/* Extra-bold requested headings */
+.hero h1, #work > h2, #expertise > h2 { font-weight: 800; }
