@@ -33,3 +33,7 @@
  .portrait figcaption{font-size:12px}
 }
 @media(max-width:650px){.hero{min-height:100svh;height:auto;padding-top:86px;gap:28px;padding-bottom:32px}.portrait img{height:auto;aspect-ratio:374/404;max-height:32svh}.hero h1{font-size:clamp(27px,7vw,34px)}}
+
+/* Reserve 32px below floating navigation, within the same viewport. */
+@media(min-width:651px){.hero{padding-top:128px;padding-bottom:12px}.hero .portrait{width:min(420px,35%,calc((100svh - 220px)*.80));}.hero .portrait img{max-height:calc(100svh - 260px)}}
+@media(min-width:651px) and (max-height:650px){.hero{padding-top:124px}.hero .portrait{width:min(420px,35%,calc((100svh - 200px)*.80))}}
