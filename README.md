@@ -1,1 +1,1 @@
-Upload website files to GitHub Pages. The Cloudflare endpoint is already configured. Start your Telegram bot and test the contact form. Add rate limiting or Turnstile before public use. Never upload bot credentials. Resume PDF is not included.
+Upload the extracted files to GitHub Pages. Endpoint is already configured. HTTP 502 requires a Cloudflare/Telegram fix; this website update cannot fix it. No credentials belong in GitHub. Resume PDF is not included. Add spam protection to the Worker before public use.
