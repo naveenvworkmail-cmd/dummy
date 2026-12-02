@@ -1,0 +1,1 @@
+Upload index.html, chargeasy.html and chargeasy-design.svg together to the repository root. Replace existing index.html. Optional: upload resume.pdf to the same location.
