@@ -1,0 +1,1 @@
+Upload index.html and assets folder to the repository root. CSS, JavaScript and images are embedded in index.html. Add your resume as assets/resume/resume.pdf. GitHub Settings > Pages > main > / (root).

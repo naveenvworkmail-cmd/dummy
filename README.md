@@ -1,1 +1,4 @@
-Upload the extracted files to the root of your existing GitHub Pages repository. Submit a test enquiry from the live site. Check Gmail and spam for the FormSubmit activation email and confirm it, then submit another test. No Cloudflare or Telegram is required. The recipient email is public in the source. FormSubmit handles visitor data; delivery and activation must be tested live. Remove old contact-config.js from GitHub if desired; it is no longer used. Resume PDF was not included in the source archive.
+# Portfolio website
+Upload index.html, styles.css, script.js and the assets folder to your GitHub repository root. In Settings > Pages, choose Deploy from a branch, main, / (root), and Save.
+
+The original Figma SVG is preserved as a vector asset. Its outlined text and internal elements are not separate HTML elements; the layout scales proportionally rather than reflowing. No backend or live integrations are included. JavaScript adds scroll progress and back-to-top functionality.
