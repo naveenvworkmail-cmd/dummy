@@ -1,1 +1,1 @@
-Upload index.html, chargeasy.html and chargeasy-design.svg together to the repository root. Replace existing index.html. Optional: upload resume.pdf to the same location.
+Upload the four SVG files and chargeasy-extra.js to the root of EV-testing- repository. Edit its existing index.html and insert <script src="./chargeasy-extra.js"></script> immediately before </body>. Commit. This preserves existing site. Do not replace index.html with a different site. The extra section appears before the first footer or at the end of the body.
